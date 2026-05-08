@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TripBuilder · Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for the TripBuilder mobile app." />
+    <style>
+      :root {
+        --fg: #1f1f23;
+        --muted: #5b5b66;
+        --accent: #3f51b5;
+        --bg: #ffffff;
+        --border: #e6e6ee;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fg: #f5f5f7;
+          --muted: #b1b1bd;
+          --accent: #8aa0ff;
+          --bg: #15151a;
+          --border: #2a2a32;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: var(--fg);
+        background: var(--bg);
+        padding: 32px 16px 96px;
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.01em; }
+      h2 { font-size: 22px; margin: 32px 0 8px; letter-spacing: -0.01em; }
+      h3 { font-size: 17px; margin: 20px 0 6px; }
+      p, li { color: var(--fg); }
+      .meta { color: var(--muted); margin: 0 0 24px; }
+      a { color: var(--accent); }
+      ul { padding-left: 22px; }
+      li { margin: 4px 0; }
+      hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+      .table-wrap { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+      th { color: var(--muted); font-weight: 600; }
+      code {
+        background: var(--border);
+        padding: 1px 6px;
+        border-radius: 4px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        TripBuilder · Effective date: <strong>8 May 2026</strong> · Last updated: 8 May 2026
+      </p>
+
+      <p>
+        This Privacy Policy explains how TripBuilder ("we", "us", "our") collects, uses, and
+        protects your information when you use the TripBuilder mobile application (the "App").
+        By using the App, you agree to the practices described below.
+      </p>
+
+      <h2>1. Information we collect</h2>
+
+      <h3>1.1 Account information</h3>
+      <ul>
+        <li>Email address and password (password is never stored in plaintext — Firebase Authentication handles it)</li>
+        <li>Display name (optional)</li>
+        <li>Sign-in metadata: account creation date, last sign-in time</li>
+      </ul>
+
+      <h3>1.2 Trip content you create</h3>
+      <ul>
+        <li>Destination, travel dates, trip preferences, traveler type, budget, dietary restrictions, interests, notes you write</li>
+        <li>AI-generated itineraries (day-by-day activities, locations, descriptions)</li>
+        <li>Expenses you log (label, amount, currency, category, date, optional note)</li>
+        <li>Documents you upload (PDFs and photos — e.g. boarding passes, hotel reservations)</li>
+      </ul>
+
+      <h3>1.3 Device permissions</h3>
+      <p>The App requests these permissions only when needed:</p>
+      <ul>
+        <li><strong>Camera</strong> — to scan or photograph travel documents you choose to upload.</li>
+        <li><strong>Photo library</strong> — to attach existing photos you select to a trip document.</li>
+        <li><strong>Location</strong> — to show nearby activities on the map. We do not track your location in the background; we only request your current position when you open the map.</li>
+      </ul>
+
+      <h3>1.4 Subscription and purchase data</h3>
+      <ul>
+        <li>Subscription tier (free or Pro), purchase tokens, renewal status</li>
+        <li>Purchase data is processed by Apple, Google, and RevenueCat — we never see your payment card details</li>
+      </ul>
+
+      <h3>1.5 Usage data</h3>
+      <ul>
+        <li>Number of AI itinerary generations per month (for cap enforcement)</li>
+        <li>Generation timestamps and language preferences</li>
+        <li>Errors and crashes (anonymous diagnostic data)</li>
+      </ul>
+
+      <h2>2. How we use your information</h2>
+      <ul>
+        <li>To create and manage your account, sign you in across devices</li>
+        <li>To save and sync your trips so you can access them anywhere</li>
+        <li>To generate AI itineraries based on the trip parameters you enter</li>
+        <li>To enforce free vs. Pro tier limits (e.g. monthly AI generation cap)</li>
+        <li>To process subscription purchases and verify entitlements</li>
+        <li>To improve reliability and fix bugs</li>
+        <li>To comply with legal obligations</li>
+      </ul>
+
+      <h2>3. Third-party services</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Purpose</th>
+              <th>Privacy Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Firebase Authentication, Firestore, Cloud Storage, Cloud Functions (Google LLC)</td>
+              <td>Account management, trip sync, document storage, server-side logic</td>
+              <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td>
+            </tr>
+            <tr>
+              <td>Anthropic (Claude AI)</td>
+              <td>AI itinerary generation. We send your trip parameters (destination, dates, preferences) and receive a generated itinerary back. We do not send personal identifiers (your name, email, or uid) to Anthropic.</td>
+              <td><a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a></td>
+            </tr>
+            <tr>
+              <td>RevenueCat</td>
+              <td>Subscription management across Apple App Store and Google Play</td>
+              <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></td>
+            </tr>
+            <tr>
+              <td>Apple App Store / Google Play</td>
+              <td>Distribution and in-app purchase processing</td>
+              <td>
+                <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>
+                ·
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Google Maps Platform</td>
+              <td>Map rendering and place lookups inside the App</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>4. Data storage and security</h2>
+      <p>
+        Your data is stored in Firebase services hosted in the <strong>europe-west1</strong> region (Belgium).
+        Communication with our servers uses HTTPS. Firestore Security Rules ensure your data is only
+        accessible to your own account — other users cannot read or modify your trips, expenses, or documents.
+      </p>
+
+      <h2>5. Data retention</h2>
+      <ul>
+        <li>Trip data, expenses, and documents are kept until you delete them or delete your account.</li>
+        <li>Account data is kept for as long as your account exists.</li>
+        <li>Anonymized diagnostic logs are retained for up to 90 days.</li>
+      </ul>
+
+      <h2>6. Your rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>Access the data we hold about you</li>
+        <li>Correct inaccurate information (you can edit your profile inside the App)</li>
+        <li>Delete your account and all associated data</li>
+        <li>Export your trips data on request</li>
+        <li>Withdraw consent for optional data processing</li>
+      </ul>
+      <p>
+        To exercise these rights, contact us at the email below. If you are in the EU/EEA or UK,
+        you may also have the right to lodge a complaint with your data protection authority.
+      </p>
+
+      <h2>7. Children</h2>
+      <p>
+        TripBuilder is not directed at children under 13 (or under 16 in jurisdictions where that
+        is the applicable threshold). We do not knowingly collect personal data from children. If
+        you believe a child has created an account, contact us and we will delete the data.
+      </p>
+
+      <h2>8. International transfers</h2>
+      <p>
+        Some of our service providers (Firebase, Anthropic, RevenueCat) may process data in
+        countries other than your own, including the United States. Where required, transfers
+        rely on appropriate safeguards such as Standard Contractual Clauses.
+      </p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy as the App evolves. The "Last updated" date at the
+        top of the page reflects the most recent revision. Material changes will be communicated
+        in-app before they take effect.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        Questions about this Privacy Policy or your data can be sent to:
+        <br />
+        <strong>support@tripbuilderai.app</strong>
+      </p>
+
+      <hr />
+      <p class="meta">
+        TripBuilder is published by Omar Ibrahim. This Privacy Policy is governed by the laws of Italy.
+      </p>
+    </main>
+  </body>
+</html>
